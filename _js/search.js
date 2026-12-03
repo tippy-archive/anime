@@ -132,7 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-function renderWithAnimation(data) {
+    function renderWithAnimation(data) {
         searchResults.innerHTML = '';
 
         if (data.length === 0) {
@@ -143,13 +143,19 @@ function renderWithAnimation(data) {
             return;
         }
 
-        data.forEach((item, index) => {
+        const bookmarks = JSON.parse(localStorage.getItem('tippy_bookmarks')) || [];
+        const bookmarkedUrls = new Set(bookmarks.map(b => b.u));
+
+        data.forEach((item) => {
             const wrapper = document.createElement('div');
             wrapper.className = 'search-item-animated';
 
             const imgUrl = item.i.startsWith('data:image') 
                 ? item.i 
                 : `https://lh3.googleusercontent.com/pw/AP1Gcz${item.i}`;
+
+            const isMarked = bookmarkedUrls.has(item.u) ? 'is-bookmarked' : '';
+            const titleEncoded = encodeURIComponent(item.t || '');
 
             wrapper.innerHTML = `
         <a href="${item.u}" class="list-item" data-c="${item.c || ''}" data-d="${item.d || ''}" data-i="${item.i || ''}">
@@ -161,6 +167,19 @@ function renderWithAnimation(data) {
                         ${item.c ? `<div class="badge-sub">${subMap[item.c]}</div>` : ''}
                     </div>
                     ` : ''}
+                    <button type="button"
+                        class="bookmark-btn ${isMarked}"
+                        data-u="${item.u}"
+                        data-i="${item.i || ''}"
+                        data-t="${titleEncoded}"
+                        data-c="${item.c || ''}"
+                        data-d="${item.d || ''}"
+                        aria-label="북마크"
+                        title="북마크">
+                        <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </button>
                     <img src="${imgUrl}" loading="lazy" alt="${item.t}"/>
                 </li>
                 <li class="list-title"><p>${item.t}</p></li>

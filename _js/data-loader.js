@@ -2,11 +2,120 @@ const subMap = {"1": "한국어", "2": "일본어", "3": "통합", "4": "제작�
 const typeMap = {"1": "TVA", "2": "영화", "3": "OVA", "4": "라이브"};
 
 const MENU_IMAGE_BASE_URL = "https://lh3.googleusercontent.com/pw/AP1Gcz";
+const BOOKMARK_STORAGE_KEY = "tippy_bookmarks";
+
+// 북마크 탭에서 해제된 항목을 탭을 떠날 때 실제 삭제하기 위해 임시 보관
+const pendingUnbookmarkUrls = new Set();
 
 const getFullImageUrl = (i) => i.startsWith('data:image') ? i : `${MENU_IMAGE_BASE_URL}${i}`;
 
+function getBookmarks() {
+    try {
+        return JSON.parse(localStorage.getItem(BOOKMARK_STORAGE_KEY)) || [];
+    } catch {
+        return [];
+    }
+}
+
+function saveBookmarks(bookmarks) {
+    localStorage.setItem(BOOKMARK_STORAGE_KEY, JSON.stringify(bookmarks));
+}
+
+function isBookmarked(url) {
+    return getBookmarks().some(item => item.u === url);
+}
+
+function isBookmarkTabActive() {
+    const activeFilterBtn = document.querySelector('.year-filter-btn.active');
+    return activeFilterBtn && activeFilterBtn.getAttribute('data-year') === 'bookmark';
+}
+
+function flushPendingUnbookmarks() {
+    if (pendingUnbookmarkUrls.size === 0) return;
+
+    const currentBookmarks = getBookmarks();
+    const filtered = currentBookmarks.filter(item => !pendingUnbookmarkUrls.has(item.u));
+    saveBookmarks(filtered);
+    pendingUnbookmarkUrls.clear();
+}
+
+function getBookmarkButtonHTML(item) {
+    const activeClass = (isBookmarked(item.u) && !pendingUnbookmarkUrls.has(item.u)) ? 'is-bookmarked' : '';
+    const titleText = encodeURIComponent(item.t || '');
+    return `
+        <button type="button"
+            class="bookmark-btn ${activeClass}"
+            data-u="${item.u}"
+            data-i="${item.i || ''}"
+            data-t="${titleText}"
+            data-c="${item.c || ''}"
+            data-d="${item.d || ''}"
+            aria-label="북마크"
+            title="북마크">
+            <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+        </button>
+    `;
+}
+
+function renderCardHTML(item, extraClass = '') {
+    const hasBadge = (item.c && subMap[item.c]) || (item.d && typeMap[item.d]);
+    const itemClass = extraClass ? `list-item ${extraClass}` : 'list-item';
+
+    return `
+        <a href="${item.u}" class="${itemClass}" data-c="${item.c || ''}" data-d="${item.d || ''}" data-i="${item.i || ''}">
+            <ul class="list-select playlist-main">
+                <li class="list-img">
+                    ${hasBadge ? `
+                    <div class="badge-container">
+                        ${(item.d && typeMap[item.d]) ? `<div class="badge-type">${typeMap[item.d]}</div>` : ''}
+                        ${(item.c && subMap[item.c]) ? `<div class="badge-sub">${subMap[item.c]}</div>` : ''}
+                    </div>
+                    ` : ''}
+                    ${getBookmarkButtonHTML(item)}
+                    <img src="${getFullImageUrl(item.i)}" loading="lazy" alt="${item.t}"/>
+                </li>
+                <li class="list-title"><p>${item.t}</p></li>
+            </ul>
+        </a>
+    `;
+}
+
+window.refreshBookmarkStates = function () {
+    const bookmarks = getBookmarks();
+    const bookmarkedUrls = new Set(bookmarks.map(b => b.u));
+
+    document.querySelectorAll('.bookmark-btn').forEach(btn => {
+        const u = btn.getAttribute('data-u');
+        if (bookmarkedUrls.has(u) && !pendingUnbookmarkUrls.has(u)) {
+            btn.classList.add('is-bookmarked');
+        } else {
+            btn.classList.remove('is-bookmarked');
+        }
+    });
+};
+
+function renderBookmarkView() {
+    const mainContent = document.getElementById('main-content');
+    if (!mainContent) return;
+
+    const bookmarks = getBookmarks();
+    mainContent.innerHTML = `
+        <div class="main-middle">
+            <p id="bookmark">북마크</p>
+        </div>
+        <div class="main-list">
+            ${bookmarks.length > 0
+                ? bookmarks.map(item => renderCardHTML(item, 'is-visible')).join('')
+                : `<p class="no-result">저장된 북마크가 없습니다.</p>`
+            }
+        </div>
+    `;
+}
+
 (function () {
-    const CLEAN_VERSION = "v1.4"; 
+    const CLEAN_VERSION = "v1.5"; 
     if (localStorage.getItem('tippy_recent_items_version') !== CLEAN_VERSION) {
         localStorage.removeItem('tippy_recent_items'); 
         localStorage.setItem('tippy_recent_items_version', CLEAN_VERSION);
@@ -50,26 +159,7 @@ const getFullImageUrl = (i) => i.startsWith('data:image') ? i : `${MENU_IMAGE_BA
     })();
 
     function renderItemsHTML(items) {
-        return items.map(item => {
-            const hasBadge = (item.c && subMap[item.c]) || (item.d && typeMap[item.d]);
-            
-            return `
-            <a href="${item.u}" class="list-item" data-c="${item.c || ''}" data-d="${item.d || ''}" data-i="${item.i}">
-                <ul class="list-select playlist-main">
-                    <li class="list-img">
-                        ${hasBadge ? `
-                        <div class="badge-container">
-                            ${(item.d && typeMap[item.d]) ? `<div class="badge-type">${typeMap[item.d]}</div>` : ''}
-                            ${(item.c && subMap[item.c]) ? `<div class="badge-sub">${subMap[item.c]}</div>` : ''}
-                        </div>
-                        ` : ''}
-                        <img src="${getFullImageUrl(item.i)}" loading="lazy" alt="${item.t}"/>
-                    </li>
-                    <li class="list-title"><p>${item.t}</p></li>
-                </ul>
-            </a>
-        `;
-        }).join('');
+        return items.map(item => renderCardHTML(item)).join('');
     }
 
     function initMobileCollapse(container) {
@@ -115,7 +205,17 @@ const getFullImageUrl = (i) => i.startsWith('data:image') ? i : `${MENU_IMAGE_BA
 
         const initialHash = window.location.hash.replace('#', '');
 
-        if (initialHash && (window.yearlyDataStore[initialHash] || initialHash === '2000')) {
+        if (initialHash === 'bookmark') {
+            filterButtons.forEach(btn => {
+                if (btn.getAttribute('data-year') === 'bookmark') {
+                    btn.classList.add('active');
+                    scrollToCenter(btn);
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+            renderBookmarkView();
+        } else if (initialHash && (window.yearlyDataStore[initialHash] || initialHash === '2000')) {
             const targetKey = initialHash === '2000' ? '~2000' : initialHash;
             filterButtons.forEach(btn => {
                 if (btn.getAttribute('data-year') === initialHash) {
@@ -135,16 +235,28 @@ const getFullImageUrl = (i) => i.startsWith('data:image') ? i : `${MENU_IMAGE_BA
         }
 
         filterButtons.forEach(btn => {
-            btn.addEventListener('click', function () {
+            btn.addEventListener('click', function (e) {
+                if (this.tagName === 'A') {
+                    e.preventDefault();
+                }
+
+                const selectedYear = this.getAttribute('data-year');
+
+                // 북마크 탭이 아닌 다른 탭으로 넘어갈 때 해제 대기 항목 실제 삭제
+                if (selectedYear !== 'bookmark') {
+                    flushPendingUnbookmarks();
+                }
+
                 filterButtons.forEach(b => b.classList.remove('active'));
                 this.classList.add('active');
-                const selectedYear = this.getAttribute('data-year');
                 
                 history.pushState(null, null, `#${selectedYear === 'all' ? '' : selectedYear}`);
 
                 scrollToCenter(this);
 
-                if (selectedYear === 'all') {
+                if (selectedYear === 'bookmark') {
+                    renderBookmarkView();
+                } else if (selectedYear === 'all') {
                     restoreOriginalMobileContent();
                 } else {
                     const targetKey = selectedYear === '2000' ? '~2000' : selectedYear;
@@ -156,9 +268,27 @@ const getFullImageUrl = (i) => i.startsWith('data:image') ? i : `${MENU_IMAGE_BA
         const sideLinks = document.querySelectorAll('.row-side a[href^="#"]');
         sideLinks.forEach(link => {
             const href = link.getAttribute('href');
-            if (/^#\d{4}$/.test(href) || href === '#2000') {
+            if (href === '#bookmark') {
                 link.addEventListener('click', function (e) {
                     e.preventDefault();
+                    history.pushState(null, null, href);
+
+                    filterButtons.forEach(btn => {
+                        if (btn.getAttribute('data-year') === 'bookmark') {
+                            btn.classList.add('active');
+                            scrollToCenter(btn);
+                        } else {
+                            btn.classList.remove('active');
+                        }
+                    });
+
+                    renderBookmarkView();
+                });
+            } else if (/^#\d{4}$/.test(href) || href === '#2000') {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    flushPendingUnbookmarks();
+
                     const targetYear = href.replace('#', '');
                     const targetKey = targetYear === '2000' ? '~2000' : targetYear;
                     
@@ -189,7 +319,7 @@ const getFullImageUrl = (i) => i.startsWith('data:image') ? i : `${MENU_IMAGE_BA
         }
     }
 
-function scrollToCenter(btn) {
+    function scrollToCenter(btn) {
         const container = document.getElementById('yearFilterScroll');
         if (!container || !btn) return;
 
@@ -293,28 +423,51 @@ function loadRecentItems() {
 
     recentContainer.style.display = 'block';
 
-    recentList.innerHTML = recent.map(item => {
-        const hasBadge = (item.c && subMap[item.c]) || (item.d && typeMap[item.d]);
-        
-        return `
-        <a href="${item.u}" class="list-item is-visible" data-c="${item.c || ''}" data-d="${item.d || ''}" data-i="${item.i}">
-            <ul class="list-select playlist-main">
-                <li class="list-img">
-                    ${hasBadge ? `
-                    <div class="badge-container">
-                        ${(item.d && typeMap[item.d]) ? `<div class="badge-type">${typeMap[item.d]}</div>` : ''}
-                        ${(item.c && subMap[item.c]) ? `<div class="badge-sub">${subMap[item.c]}</div>` : ''}
-                    </div>
-                    ` : ''}
-                    <img src="${getFullImageUrl(item.i)}" loading="lazy" alt="${item.t}"/>
-                </li>
-                <li class="list-title"><p>${item.t}</p></li>
-            </ul>
-        </a>
-    `}).join('');
+    recentList.innerHTML = recent.map(item => renderCardHTML(item, 'is-visible')).join('');
 }
 
 document.addEventListener('click', function (e) {
+    const bookmarkBtn = e.target.closest('.bookmark-btn');
+    if (bookmarkBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+
+        const parentLink = bookmarkBtn.closest('a.list-item');
+        const itemData = {
+            u: bookmarkBtn.getAttribute('data-u') || (parentLink ? parentLink.getAttribute('href') : ''),
+            i: bookmarkBtn.getAttribute('data-i') || (parentLink ? parentLink.getAttribute('data-i') : ''),
+            t: decodeURIComponent(bookmarkBtn.getAttribute('data-t') || '') || (parentLink ? parentLink.querySelector('.list-title p').innerHTML : ''),
+            c: bookmarkBtn.getAttribute('data-c') || (parentLink ? parentLink.getAttribute('data-c') : ''),
+            d: bookmarkBtn.getAttribute('data-d') || (parentLink ? parentLink.getAttribute('data-d') : '')
+        };
+
+        if (!itemData.u) return;
+
+        if (isBookmarkTabActive()) {
+            // 북마크 탭에서는 바로 삭제하지 않고 해제 대기 상태만 토글
+            if (pendingUnbookmarkUrls.has(itemData.u)) {
+                pendingUnbookmarkUrls.delete(itemData.u);
+            } else {
+                pendingUnbookmarkUrls.add(itemData.u);
+            }
+            window.refreshBookmarkStates();
+            return;
+        }
+
+        let bookmarks = getBookmarks();
+        const existsIndex = bookmarks.findIndex(b => b.u === itemData.u);
+        if (existsIndex > -1) {
+            bookmarks.splice(existsIndex, 1);
+            pendingUnbookmarkUrls.delete(itemData.u);
+        } else {
+            bookmarks.unshift(itemData);
+            pendingUnbookmarkUrls.delete(itemData.u);
+        }
+        saveBookmarks(bookmarks);
+        window.refreshBookmarkStates();
+        return;
+    }
+
     const link = e.target.closest('a.list-item');
     if (link) {
         const itemData = {

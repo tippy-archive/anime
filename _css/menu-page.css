@@ -93,40 +93,39 @@ body {
     position: relative; /* 기준점 설정 */
     display: flex;
     gap: 8px;
-    overflow-x: auto;
+    overflow-x: scroll;
     max-width: 1000px;
     width: 100%;
     box-sizing: border-box;
     padding-bottom: 6px;
     scrollbar-width: thin;
+    scrollbar-color: #94a3b8 #f1f5f9;
 }
 
 .year-filter-scroll::-webkit-scrollbar {
-    height: 6px;
+    display: block;
+    height: 8px;
 }
 
-.year-filter-scroll::-webkit-scrollbar-thumb {
-    background-color: #cbd5e1;
+.year-filter-scroll::-webkit-scrollbar-track {
+    background: #f1f5f9;
     border-radius: 4px;
 }
 
-.year-filter-btn {
-    flex-shrink: 0;
-    padding: 8px 16px;
-    background-color: #f1f5f9;
-    border: 1px solid #e2e8f0;
-    border-radius: 20px;
-    font-family: inherit;
-    font-weight: bold;
-    font-size: 14px;
-    color: #475569;
-    cursor: pointer;
-    transition: all 0.2s ease;
+.year-filter-scroll::-webkit-scrollbar-thumb {
+    background-color: #94a3b8;
+    border-radius: 4px;
 }
 
-.year-filter-btn:hover {
-    background-color: #e2e8f0;
-    color: #1e293b;
+.year-filter-scroll::-webkit-scrollbar-thumb:hover {
+    background-color: #64748b;
+}
+
+a.year-filter-btn {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .year-filter-btn.active {
@@ -134,6 +133,37 @@ body {
     color: #ffffff;
     border-color: transparent;
     box-shadow: 0 2px 8px rgba(203, 162, 255, 0.4);
+}
+
+/* 이미지 우측 상단 북마크 버튼 */
+.bookmark-btn {
+    position: absolute;
+    z-index: 6;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    background-color: rgba(15, 23, 42, 0.55);
+    color: #ffffff;
+    fill: none;
+    transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease, fill 0.2s ease;
+}
+
+.bookmark-btn:hover {
+    transform: scale(1.08);
+    background-color: rgba(15, 23, 42, 0.78);
+}
+
+.bookmark-btn.is-bookmarked {
+    background-color: #ffffff;
+    color: #ff5e8a;
+    fill: #ff5e8a;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.bookmark-btn.is-bookmarked svg {
+    fill: #ff5e8a;
 }
 
 .main-middle {

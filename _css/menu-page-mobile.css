@@ -67,14 +67,20 @@
 .year-filter-scroll {
     display: flex;
     gap: 6px;
-    overflow-x: auto;
+    overflow-x: scroll;
     width: 98vw;
-    padding-bottom: 4px;
-    scrollbar-width: none;
+    padding-bottom: 6px;
+    scrollbar-width: thin;
 }
 
 .year-filter-scroll::-webkit-scrollbar {
-    display: none;
+    display: block;
+    height: 5px;
+}
+
+.year-filter-scroll::-webkit-scrollbar-thumb {
+    background-color: #94a3b8;
+    border-radius: 4px;
 }
 
 .year-filter-btn {
@@ -96,6 +102,20 @@
     border-color: transparent;
     box-shadow: 0 2px 6px rgba(203, 162, 255, 0.4);
 }
+
+.bookmark-btn {
+    top: 4px;
+    right: 4px;
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+}
+
+.bookmark-btn svg {
+    width: 12px;
+    height: 12px;
+}
+
     .main-middle {
         font-size: 12px;
         padding: 6px;

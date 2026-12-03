@@ -86,6 +86,20 @@
         padding: 0 10px 10px 10px;
     }
 
+/* menu-page-desktop.css (@media (min-width: 1600px)) */
+.bookmark-btn {
+    top: 10px;
+    right: 10px;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+}
+
+.bookmark-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
     .main-middle {
         font-size: 20px;
         padding: 12px;
