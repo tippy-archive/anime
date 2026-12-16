@@ -1,5 +1,5 @@
 {
-"aria-02": [
+"aria_02": [
 { "t": "ARIA The NATURAL 제0화 [OVA]", "s": "　", "l": "제0화 [OVA]", "v": "1OkLwTBDrujspygrlWRjB3ZAtokw7SsbV", "i": "NlUTVu6MTWKUbXVZOjECy49NZIY-u8j3nRgkfNNaVJAH8aFuVnEac9edASda2l5lCcZm4RsXcGf4Q6N-9vIw48XbMC9w1GBmpdamq_tc06oKw2AgJyAaAZwF31y6iBdvQpfeCLtVmJU4gC6tP7LJv0" },
 { "t": "ARIA The NATURAL 제1화", "s": "그 카니발에서의 만남은…", "l": "제1화<br>그 카니발에서의 만남은…", "v": "1IlyMS_FrsLcDhq2rZOb-bUplLyXsUcol", "i": "PqkVqPNW3PV5oJEIkRY4ck6pS_fCf4Y_dt83oHKSlkwKN8eBHT6fO7aHty0me3UxRoLu8vMHgLznm2x2tWyV2W7K5DMVHzGeBRAUwo6iF-oCXpAg9X7CIXRy3ObB-KmQA-TpiipvDWZUVJgPZ2LzBh" },
 { "t": "ARIA The NATURAL 제2화", "s": "그 보물을 찾아서...", "l": "제2화<br>그 보물을 찾아서...", "v": "1VRvySq0mcicbRc1ay_iLPjUdYMUVdQd3", "i": "NvaiTy0ZjPhsYDTRl3kTSs6Wg0ZnSZidyHQblI-WSE9m2wIFvAB2uU1O-W_nMaZNcW4TeYlyqZt6KKaIXgpXZkqDWoMZs43T-_HxXbSPi4_VmE_wmK1DoKTXC4IRxWb3huy-Av9SH7JNOI6hJlgCit" },
@@ -43,7 +43,7 @@
 { "t": "소녀는 언니를 사랑한다 제12화 [End]", "s": "라스트 댄스는 영원히", "l": "제12화 [End]<br>라스트 댄스는 영원히", "v": "1Q37GAHu1ABuspYiyBZOoGhqgVI1HYBA8", "i": "PYDu2wBCw8ngA7GEn6e-ZcZRL11KsLgUmLkVmF4Qgb0zdwOorLqD3eX8lvoJDShtMbLuPQ2ZDRw-caDwY_j_ZiV9bsb18QN-1Ic4Q_7u2wB61wFTnnagjX1uxlCTslj-sOIRtBMBYk8p8gpIbJR4i_" },
 { "t": "소녀는 언니를 사랑한다 제13화 [OVA]", "s": "커다란 소년 소녀의 세계명작 숲 ~츤데렐라~", "l": "제13화 [OVA]<br>커다란 소년 소녀의<br>세계명작 숲 ~츤데렐라~", "v": "1hcMZ9et-nChC6C6E8b7GHJR6HYO-PAw-", "i": "P72Sog-y7JvErm5PZENfr2tNsaX2aOft0P_KGNQ1BiDH9uN9AiycOUgRF3QkNklzyJO_mqWr84O3TS6VmT5oHt6dlEBv19Ab3hrtBFXmAPCFAeXNOX9xs-OiH43aN7RAXlYyRmluwwKKU9NtXT7bzi" }
 ],
-"rozen-ova": [
+"rozen_ova": [
 { "t": "로젠 메이든 오베르튜레 전편", "s": "유구", "l": "전편<br>유구", "v": "1hrzU_SvRhSVbYgM4Hm1b9bQYcO9sNEdJ", "i": "OezsCqBoODe_-STFDCz0BRjtacSNXqA9eiQK6mXlxc6S2ms_MpYNdRS3GqdlBs5whgKWbJB9ekUkuYz17D21EKOFAUusTEbkvbu3ucecTciywF-lCdpxFHleV3kJXPQ4u4XPEmQMuEpB5nqxR2qssP" },
 { "t": "로젠 메이든 오베르튜레 후편", "s": "허식", "l": "후편<br>허식", "v": "1YfHr9kiC4p-mv6MTlwsvCB0ZO1kTYA3a", "i": "PCxW-IvB0Flr8hNzuoaX7eGxKROXD0FKPS50oLcnBqsJSfiLwNL-3N4n-JjZjAKwK40jJ85nLnZoDJKcZRWUh--yiG8wYnLOrtRbJ3ZyBTrO_yiCq9LGuHE7HVjSJJoLVVpELT54BoEQYmFyaWB0PG" },
 { "t": "로젠 메이든 오베르튜레 오프닝 테마", "s": "「장미지옥소녀」", "l": "오프닝 테마<br>「장미지옥소녀」", "v": "1T2bFY89hBrqbQqKLTkuULUzWXwI6wd3I", "i": "NJrU9yP0oKdHuGOoh9rC9Pu7M_F-bMnkja8-BPagwDO2MGc8AbUhzOKYjtSVBJqTP7UQP2cBDUtxqjzejvNhwwYCC1CsIS4i2VVR6jrnNaDbqsa1G6KJysGoN7tqbMhmcFLIlQdcH53Kzm0Kp0YnmN" },
@@ -94,7 +94,7 @@
 { "t": "토나그라! 오프닝 테마", "s": "「DRAMATIC☆GIRLY」", "l": "오프닝 테마<br>「DRAMATIC☆GIRLY」", "v": "1vPOXDePKwkMrJwUy-KZXD89sYD-JparN", "i": "Nhh4E6KPP7Aw8w2yqWZ-64xl3alHApxYaNjv8K0lgdLewJKh7vIdPA16jM3MWM_6af64Csim4O6Arc-F1y9x5BTtRp8NZfLgx4ZgmulRQgVThCfs_4_w-zQzYJUn1IE8yv1yTyV8s45KBzhfXkIhc1" },
 { "t": "토나그라! 엔딩 테마", "s": "「逢いたい気持ちから〜Placid time〜」", "l": "엔딩 테마<br>「逢いたい気持ちから<br>〜Placid time〜」", "v": "1YmDBYUdukMtPid2Nhr1YaweIQ0MlINMn", "i": "OpHD83xNrjJwN_oRaVQTpRKCvKFb6JA05V1hNQd3KyIx2OIxX5tuwSWZ8bFaT7LqNzMlu72Jszo9XaECZI2PperPhYs4WF1T_kJyOS6uj0VMCfZdQBnQCFyIEFmG6sc-D79T5ALGJpqdMNc29wVWCH" }
 ],
-"zero-01": [
+"zero_01": [
 { "t": "제로의 사역마 제1화", "s": "제로 루이즈", "l": "제1화<br>제로 루이즈", "v": "1lXlpZMlICYoB1RyJXIaErFP7LW44UvvB", "i": "NpkdHeoiPH03U0mpp4TWODPRR8w3jtc3Ut8E7To6XHZvUTOxhse5I-utCnPiRcNvTCAM1YySu83gKhhrhgdWeDefjEH-nbJN1RkdESMtuIg7WBjKDKMRXAANiTvejmGjLiiZEUM-bvCkMUmPPL0EPv" },
 { "t": "제로의 사역마 제2화", "s": "평민 사역마", "l": "제2화<br>평민 사역마", "v": "1pb1TrM3NEiKd6vHk3kf-nniPsTmXm5Y3", "i": "NNztBQWiKLKF7NnSOIOFvUH5LuhOZsr7VBm25e4ln1Z3IZtf6OVcmuEIagfNsT9sCLAQWB9MA8jXQw0J2iPoh9q2FLc5FAihODdTkXGdg13eNZNiXDnLklbh1Fn43qcKthkfLF9IF99Xx0KJl_i9m-" },
 { "t": "제로의 사역마 제3화", "s": "아찔한 유혹", "l": "제3화<br>아찔한 유혹", "v": "16gpkCXF5WZicuHy7KyDkDRc5CzoV1riD", "i": "MHsfEBWLpipBcSJNaa4-FcjYKmHP7CdP--0csM-gROrwwTlC_STIUgIWDxsbCkbPsQftXMd4Y33SR7xsoTFu9J-ZdC3dlp8MlRr7Dmylf6GIOdIOizXWbmId2KAee-0i4TODfC048SxOSPkNERAaI7" },

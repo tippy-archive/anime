@@ -1,5 +1,5 @@
 {
-"ika-musume-01": [
+"ika-musume_01": [
 { "t": "침략! 오징어 소녀 제1화", "s": "침략할 것이오징!・동포 아니오징?・강적이오징", "l": "제1화<br>침략할 것이오징!<br>동포 아니오징?<br>강적이오징", "v": "1a9PGSdZl8koJbykO204jVyDpBHnnxowK", "i": "MYDDFNe-zPUKTXpsH4jLLkh2UIPkgZNUa0v9gJ9v7YpQrxWdRm9q5zKY4ldpvoy6ZKCGLk6WQmu0aOrifL5LNeY28imDFuq3H77CIgMHINBxGM51C1ZVjOQcueGDXd2uFGuEMFbpSCimyt6Zc5F-kv" },
 { "t": "침략! 오징어 소녀 제2화", "s": "같은 편이오징・축하해주오징・遊ばなイカ?", "l": "제2화<br>같은 편이오징<br>축하해주오징<br>遊ばなイカ?", "v": "15iNtNY3QdaZeO1msVLG3YlrbtKyvtzwL", "i": "OjZRo14OEB6QCup4KBJpD30m75IBRUJeSTCQozNS8uEAapre9sIZiB0ESIVyQmvOKd01WOzDYFFzUvfkBYp3q53naCCMufNgG7hOPPRZqAcoaHAUOTCdVgqP1HbarwSKmWVWG1-0D4TEsqj1D74UyX" },
 { "t": "침략! 오징어 소녀 제3화", "s": "무서워 마오징・천적이오징・신입이오징", "l": "제3화<br>무서워 마오징<br>천적이오징<br>신입이오징", "v": "1EVAaWxzTPTDbL6D0QjjoPWLvdLhf-mCn", "i": "P85iTwVrEN8cghLd50G7y7x7wpmlqaKUQSs488BxZgkc0rhaJ4WAdmqSwfpzXnrvcaJEJa82xh63G2aTVTULMQe0WSbwmj1fNuRKTqmGZL-62vFKkmifr3CFuhhb2QnsEY-m63ZaQckUVebWkNr32W" },
@@ -33,7 +33,7 @@
 { "t": "하늘의 소리 오프닝 테마", "s": "「빛의 선율」", "l": "오프닝 테마<br>「빛의 선율」", "v": "1adzMkKsnoxxP_MvkggDHYg-vdlr1L3Xg", "i": "PXj2RBB1iNz1Y3PgNisWqn7BUKwUvH2bBqXVq_8o24TSDvn9165pSrOBZ8F2nvjZf_r1G8lTIaYGnPV4TDVkjaMvr1_PdwZk0y3rJ3_D-2X1-Mx8DYiRQjGYS-MaCpcFSn0sgOg6OlJ5jfr7-xF5jI" },
 { "t": "하늘의 소리 엔딩 테마", "s": "「Girls, Be Ambitious.」", "l": "엔딩 테마<br>「Girls, Be Ambitious.」", "v": "1ZidR9Cklq7AVJEmzHKL0w1FFtwPgGhXJ", "i": "OZm0gw6VxsTJxoI_jKsBGzhg6G8dXbSPUbyP98r_42RLy-CtZnhV9ebhrTahAJYs7iRTJMH313XGCgwfSZwTa0xOXci-f-H6bsZ_8f2XOsC9awYbTrF9cD8pQ-eD-3rtXkmIACdSWpRFSS4NsTU2SS" }
 ],
-"tamayura-ova": [
+"tamayura_ova": [
 { "t": "타마유라 제1화", "s": "훈훈함이 넘치는 마을 / 물빛의 쪼그만 차표", "l": "제1화<br>훈훈함이 넘치는 마을<br>물빛의 쪼그만 차표", "v": "1guI2zshzVv2e6hfblNPbVb__V5PteNgV", "i": "MFl_1m6YDNmfUASlnxGK_RIN23lShq0FzcsG3RJ8n8A4OTO9oKRBR86QXdYZcvV1l5Xv8EQsNjaZgJw1YomvM-24rSVDPI2ZgtPLZ_phmRS_PfAJYDDXuGHMM0yGM8OqGET60RbqC1sJCvsEItwREL" },
 { "t": "타마유라 제2화 [End]", "s": "다같이 걷다보면 행복 / 그것은 어떤 날", "l": "제2화 [End]<br>다같이 걷다보면 행복<br>그것은 어떤 날", "v": "1NAFGjsI4onN6I34DeEoOK0LrTMmiiPv7", "i": "P8EPQK-OlGz1zuLDCno7yuB4b7RplNR4AGS2wMScHiBQbf30iUhOmtZDNK_A56ih8cVu4YyegXV0Sbtbz85t7kA7BKKkszgNacsPnIn07g-spmk7wXVE2_UEaeU2bwWBdiZhty84FmTPyvOB7IFs6O" },
 { "t": "타마유라 오프닝 테마", "s": "「상냥함에 감싸였다면」", "l": "오프닝 테마<br>「상냥함에 감싸였다면」", "v": "1joHuTAZ_kbJeNn8ljBrsqGHLQCU4ehr8", "i": "NJcgD6zEZDUPY8TiefmxOz4uXUyBAUwb1eUiWtZJecXxphcz0N3koLBg8FYy1BBvlgHr_a0tMWOdmU4JpzG7T5VV7cI_1GVrU3FDDa9umFR9KnaGkFLDjaNUd4OMIB3AM9GXZsBdYfmxoaWboEOk1I" },

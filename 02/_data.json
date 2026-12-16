@@ -72,7 +72,7 @@
 { "t": "하이바네 연맹 오프닝 테마", "s": "「free bird〜真昼の月へと〜」", "l": "오프닝 테마<br>「free bird〜真昼の月へと〜」", "v": "1HV0jROzlKCVjeTxf-eBj9ac3lx4r7vDA", "i": "PASRRctvJiWF0hVuLEW3LRZrYgc0vhdo-fWUYsB0YHzjX14sBdZLv42QzYyZrMA-8hdZN0gsm8FvF0x8Cb2lSHGCer6-r0JJFnubR0XkDJRI3fS8f4AnC7hDuWbkx-HWB00OlxVjpefFxHYBwOIQV5" },
 { "t": "하이바네 연맹 엔딩 테마", "s": "「Blue Flow」", "l": "엔딩 테마<br>「Blue Flow」", "v": "1JnMQ0FcmeZUOlW-9eFOBSg2SKc5NqPKp", "i": "MrOVR9Dr78iaE3G_12CVxG2qQk4zz0FS-mCVgl5iD3NNmLJ7pp6PdnebC0dqd2mhoQOrb1J3xqDoczQyh0-VxZEMK2--tw1DrZcmy7ltfxqBog4VzUnFSKBLIyYM5wWJ2CTIGhym5UuaGzfmkmR7a4" }
 ],
-"mahoro-02": [
+"mahoro_02": [
 { "t": "마호로매틱 ~더 아름다운 것~ 제1화", "s": "돌아온 메이드 씨", "l": "제1화<br>돌아온 메이드 씨", "v": "1S4Bj05ieaLb38DZgPQAmjuwOWq8kFwaP", "i": "PkvuhSYD8l_4gITBVCRjnqM9Csj-Co39J76s889X_xNlUZcd0fM31jon01bpDzPeYYjH0T1Qbs3c-Dxhwn6BLr9zQ1Jy2yub1AWwVYE6KJyEU-lXOUK5onb8EQAZ9XFd28SeNf-gtnpC8Xz3mcC2qR" },
 { "t": "마호로매틱 ~더 아름다운 것~ 제2화", "s": "오늘부터 미나와", "l": "제2화<br>오늘부터 미나와", "v": "1JfVi1X6TcEGWP-4Oyrh808e2CqBac8mQ", "i": "Mm1Oy_Oklv3UMDuPLthQEBFzZKdRwhi5mI5_xjiY8wj60azxYNdvyF07Np20FFX_ZdD7b-M0QXzfavDR-K4X883kyt76IazdFCi1hR4vMV50v-UU5RVNrmqS5Oe2QGM9P7Crmul2HZHl-YhnNCAxkd" },
 { "t": "마호로매틱 ~더 아름다운 것~ 제3화", "s": "꿈은 크게", "l": "제3화<br>꿈은 크게", "v": "12fDauyJ4cYmcvy73lK14FlFLYCMYxYmE", "i": "O4VKIboWjp1jd6hvEQ6BXL69vjfVsmqQjfAJoJ9NusNhUF61q_bky3qHqgLiXR9dnNztqi4i9QRzKiKCo8cKu-106x_TV_-fj6Xfz0HNyQioJM6a4c2T_E6j49J3chxF21dBGujz_N8c87tqOevJVR" },
@@ -120,7 +120,7 @@
 { "t": "피타텐 오프닝 테마", "s": "「Wake Up Angel ～ねがいましては∞（無限）なり～」", "l": "오프닝 테마<br>「Wake Up Angel ～ねがいましては∞（無限）なり～」", "v": "1EQWxipJv4WdFFHwNOLlMwwlR3LfCaxyy", "i": "PEksP4mofjzuWrkJJavvN6L1vk4fkqnXD7nDoOxbUOkLDl2bV0h1pWXegB17hlXsGgnmjsH4VyAoitpchy79IJGMYQKYZFvnvV3ZNB5d6s8FMWHquSn7fjoFdflO0Vf9Y77uoA0tC3klkMwf7MnY1z" },
 { "t": "피타텐 엔딩 테마", "s": "「작은 마법」", "l": "엔딩 테마<br>「작은 마법」", "v": "1nL-fqyKrJ-30eUeHTozJdJQ18fqg-eoC", "i": "OgmwrEuAyFo1oX-zpb8rjNkzCAbnpOL7kIescRUXlK--DEE0wWcMi8IyvxY1584uCH0hcAc9UQ2RZnkdKEmH2bmTOO9b3Zx8XZopDrSWOzUf3YrdY0VqVCN8ZwCZTUmL-KnTS9YkFX82Ax6SUBf5kS" }
 ],
-"sispri-02": [
+"sispri_02": [
 { "t": "시스터 프린세스 리퓨어 제1화", "s": "하트 데이즈", "l": "제1화<br>하트 데이즈", "v": "1Z3OeOt2gesWEaQRh0dVMSwv-flG4s0X1", "i": "NN-c6ycwAxTReTwMrjTagul8yQjERcMLZBVo5ZDtVNX_Y2stSDNEqPRlj6Vqd6_BR_0pKtrhJbPdwW8ULxBbnfAtj2j3nixFLzM9Z3kpZ7HJtOY7zsu8DFjiyuwLuKf-VkkI4oHXgTIt-6UcqdjdN1" },
 { "t": "시스터 프린세스 리퓨어 제2화", "s": "비밀의 화원…이야!", "l": "제2화<br>비밀의 화원…이야!", "v": "1X_Je1z5nvII1K_VHPdhze2I0FtkKB4MZ", "i": "ObdQFQE-dKtTmWuoBz8gg6AUDKPhVjIxtHYU2IeDAAq5ADSILCV3bRmqE2jjGyfbaeXzhhJo48xMZOYTHPiTyGiPaZwE1vwNFa19adLysoY6cAnlkrTuft0aNhLaRH4IrXJy1F06y4VRnAuVYXJ85O" },
 { "t": "시스터 프린세스 리퓨어 제3화", "s": "마론의 유혹", "l": "제3화<br>마론의 유혹", "v": "1PSR1y6vNciJyxTu7rAoMDQsm6kUUcZi8", "i": "MWAaYaDE88qiBmloP05l0ah1uPDnRY4uyUlW55tf6Da-UjXdDFhdtplgm2YvAJcYAfKLlDahqzEMQxhylKec_xKg9XPNY_dkuct3Nhzlj6nrOsvNh0W2kukpu2TFVZDvubbRaR4H8TGiPfvm5qQLWX" },

@@ -1,5 +1,5 @@
 {
-"snow_sugar": [
+"snow-sugar": [
 { "t": "작은 눈의 요정 슈가 제1화", "s": "슈가와 사가의 만남", "l": "제1화<br>슈가와 사가의 만남", "v": "131n2CgFfpIIBHiuTUYAl0DTBvabWTTep", "i": "OVZHJy1UtczNXxPxk87xPxrP2E83v330awTYpH1k9Wc51Kk3X2YpLK00ELSiWc1_BRPSj2a4r0dJOsvrCBMUdLYFcqxDSuCvBFtYQ7-JaJKWvJQwcdQ-eEzfmKWx8fIcfQPLFm3YUC-vf-nksdYFAM" },
 { "t": "작은 눈의 요정 슈가 제2화", "s": "작은 룸메이트", "l": "제2화<br>작은 룸메이트", "v": "1jSUwzlefuNZL0O1LTrAp2ZhvH7LaqRqN", "i": "Nj4vv7ku5kqtyaY4etv6fhpBXYhvwazo0_Mnvn5bTAzBPWVki55sloK305KteEYHxi4M4qA2vrCl8og-qUOz_AxJ6P-MsqrIcRRrmezjNfhXbPItpWdYdvSM0juvH1nai43dABb7lC0dQAqr2uUdNO" },
 { "t": "작은 눈의 요정 슈가 제3화", "s": "반짝반짝, 따끈따끈, 폭신폭신", "l": "제3화<br>반짝반짝, 따끈따끈, 폭신폭신", "v": "12RVkZZyLkfT_oItNxKc0sha0itaOj8oH", "i": "OQU8qp864xe1BSMYU2FppTGs7Eh_gVfjeFQUjIsWn116Hn6jm5sddc-sIylDItf7lU-GjACFrQo9ytDk3pfuGTTA9uMP57ESeEAeS_8y7b1Wt_IofLV69lyzfp9UrkD9mvUGrrZi_Y7kvXX3fW0yRr" },
@@ -30,7 +30,7 @@
 { "t": "작은 눈의 요정 슈가 엔딩 테마", "s": "「Snow flower」", "l": "엔딩 테마<br>「Snow flower」", "v": "17fruvExz9dwQcl7lLRNTn2bIFeDsM9ac", "i": "MCprZBRzRfbHo5VzYdtaD_UFGvqZloz6MjclGvkNI7PASrhrnHrt-2OYScmpSbGvdUiVdm91FnXRLYld9utIpZZf6HtsgST5HrLb0A69uJ9lRuyRvU7nRFBn77fPiJYKvsde5sRfaDj0_Ym-gvIP4a" },
 { "t": "작은 눈의 요정 슈가 엔딩 테마", "s": "「마음속의 피아노」", "l": "엔딩 테마<br>「마음속의 피아노」", "v": "1n5IElwk8s5V3O0SWEm3VfKOhTj2TAt9S", "i": "NLUbBCoWJWPHejhlsZuGR-LpwJWNBnNkcB54zpFSHa1viijTEj3FvnZS8LRkSls3XQg4TOeYbjMPkjKQHNYKymwg9RHNWX2jfzOzR2Cvbmfd5MkhdFa3MaEWJPkabMwIzIeMDHSM_2jvS31U9InVvQ" }
 ],
-"mahoro-01": [
+"mahoro_01": [
 { "t": "마호로매틱 제1화", "s": "자양화가 핀 정원에서", "l": "제1화<br>자양화가 핀 정원에서", "v": "1IGVUwjIvRhmhgv-008CFYjemHglwgov2", "i": "MLkYlxe2RI5kpmaLApPl-rL0H3JnQiARuyICbBT5YVAIuEIP-hg-6e39JQhtYKCzK6eXGpuuuzSWlfLC7-1rhHKZwPTdd__2gnkpu8TBm_PpW3Ua7ccBqR8hVpyP-rHSOhuC7osmSXypMzSp9Y4skW" },
 { "t": "마호로매틱 제2화", "s": "여교사 사오리 25세", "l": "제2화<br>여교사 사오리 25세", "v": "1HgQXsz0PMg0gXSr3p8GM7KSDhgjrGrAG", "i": "MkMS56OawG0xkw-FWuNxz6m1_RrOraAd49TjUMHjbKoMj65ABFP3m64N34kB8I0t5BFxFD6vJOzsB50qDyEZUR_2kW3kCyKJeH3Vv02RID8IFWRvvfXqqWNQwn0mprUaFUtazjj6O3zwr2ZCGVqYzF" },
 { "t": "마호로매틱 제3화", "s": "묘 앞에서 덧없이", "l": "제3화<br>묘 앞에서 덧없이", "v": "1gHPsL-pdOfFh7rbOMxrRwsl9Po4eKuBJ", "i": "NaJoO7-nIUryfcfJvLaERwymJY6DljC0EAvCSrzQueXNrG3sWDcMGbTQ_1ixIO_Ulmj9Een3lzat02ExjLQV4uyV2zOpi5GQUYtImBlbjulikCz5FHNL_UZH9yBIOHr6GjMZyBqVQvP22nlxe0rohJ" },
@@ -47,7 +47,7 @@
 { "t": "마호로매틱 엔딩 테마", "s": "「마호로 DE 만보」", "l": "엔딩 테마<br>「마호로 DE 만보」", "v": "19uV1cWaNFd31EzXK1xLVknXWntEmX_as", "i": "PyFwJCYzLkUsT3anm3rI1rgSE46VaiDXgyNvQpJBN_wotxnSHLVZDzpLanpLKKazzGzg0oyrlsCto22aOFj6EHaUI-fYatLChcx4E5EiUr9OsqZSSuvJPfGFeTK_UBAz8SKUaGlCUMI-kvyWLouj9r" },
 { "t": "마호로매틱 SP", "s": "〜もっと美しいもの〜", "l": "마호로매틱 SP<br>〜もっと美しいもの〜", "v": "1EtocseUWoobzUgX1SOxIDUmLh3TbZqKg", "i": "Oe2goY0dWvuR0CSi12q_mnB3MNhKIJNU6oDrxb2xb8lLbgObJ8YBlSQZCIqOuFSVPR-IjBDngv-eTTH5EZlx3RqJol3A9u9XGJqsmtD_UZQ4NiOK_vFe5g2bS4d-cwBswvswExROIjP9zGVh7a8QiJ" }
 ],
-"hanaukyo-01": [
+"hanaukyo_01": [
 { "t": "하나우쿄 메이드대 제1화", "s": "어서오세요 주인님", "l": "제1화<br>어서오세요 주인님", "v": "12T45VDNa_0bE_u3X_oFvqB-q6X5OimBP", "i": "MXgv80rdB5WIswdeg-uhB9vNXG6ovO1PSW4tD6RNnbsM5GKGgcP6sVJXIXpgLaL5PaenWyTnnwCOZVmH-VcIG2Bm5opxoMBMBV96VjoHvXWRAtV6vkdAWRgrmMJB-FeU9t8zPxJsiQoODgchTDRJMG" },
 { "t": "하나우쿄 메이드대 제2화", "s": "쾌적한 학교생활", "l": "제2화<br>쾌적한 학교생활", "v": "122PimXa2LcJZgOONZmnVtRjSy5yWOrag", "i": "Mw5BS0pkQT1-MuWcHrjMioOgbW76zh9e-QgkI7xGKaEZ06ghhlV0vsYE6bENA1dR8jAT6KjZSkOuB4NVNS0a4Y7WJqiXWivQjl_bwZcB7qdBSP49jUiUw8jmH5xri0060hPkLcVjaqqXeP20AzJ3_y" },
 { "t": "하나우쿄 메이드대 제3화", "s": "발명 아가씨와 한여름의 진사", "l": "제3화<br>발명 아가씨와 한여름의 진사", "v": "1i1jxi4n2moUFgeKA2TUGeq5oukRAAXMg", "i": "O5Xs35Xa7MSdVDzSu1bQXumSQBMMCuMxTIw0ABCCJQlETGo7RL5WJZ0ZcrA22j3lPD-AIBku8bNNtv6CNLtObeVURsOdQxAXxggV4KlaBmjf_VG8qc7FXgF_Nm55YPiojJyj2hv2VTbgy5uea7ziBh" },
@@ -64,7 +64,7 @@
 { "t": "하나우쿄 메이드대 제14화 [OVA]", "s": "코노에가 단련시켜줄게", "l": "제14화 [OVA]<br>코노에가 단련시켜줄게", "v": "1AE1jSAkTf8J2YC8g4a2zXF3Xkbunu6IM", "i": "Mx74X499TtPzI8TqQROmHMqLV3ONzgRw-k4kLpb9wfQ54jk6MGUkT3PFkYJ2Sgu8QhyPjmaZNTa1UAl0NAqStEJVmgqsag95rooE7rXhZhxGILo0z2rSgUlaSQ_L1zAPv1_dpx1ymA1C5NLMBQoW0w" },
 { "t": "하나우쿄 메이드대 제15화 [OVA]", "s": "이쿠요가 경험시켜줄게", "l": "제15화 [OVA]<br>이쿠요가 경험시켜줄게", "v": "1U3ffPPS83Om6KTg_TKriYFEcRHxvL_Hs", "i": "M_1Kun8lmguE5pqbQzu4avV1WtjwqINk-IC8Sig5QCP9xz7z5K6yt3MyMOesCOYwkf_7g83pVsOXwtu3dMjsGzVcKFc5mQlRV96zl6xByeOiUb5S2zSZBnQnQszYQJGAy0ModYs7u7Cx9QIOBQVprl" }
 ],
-"sispri-01": [
+"sispri_01": [
 { "t": "시스터♥프린세스 제1화", "s": "내 그라디에이션", "l": "제1화<br>내 그라디에이션", "v": "1kFB2cULd7ruyLQMhgdNZC4WznXs6rTcd", "i": "NtdYFYZ_3x55YvXKqi2v-nKm8xpy_DKh5Qwq_PLZoiiStDxpMQguY89lQdzuVZp4dMlORz7OAgE0Hlu6-SfOOKy55Qt85BzYzDIrOwXawB0Kl33a1wKiFv3-BnKbTX4h_li_Mz1F2wQpbfDZTuIH05" },
 { "t": "시스터♥프린세스 제2화", "s": "오빠, 너무 좋아!", "l": "제2화<br>오빠, 너무 좋아!", "v": "1odYJcp69UswaDjaUPtiYJCP0iywHQ3L-", "i": "NidC8nSqXhtMaemI7abP5g4WumjCFYfobWHZbtS-jOa96dRUCUyeOhfs5BH5Yls87xwn7M6hLXkZJJnk9uVZa_kOMOLnDyds3CH2yErISaNijLcCgT4nXqFiDdMib4scLQ7oH-qnnBIts15RmFhY8E" },
 { "t": "시스터♥프린세스 제3화", "s": "오라버니와 함께", "l": "제3화<br>오라버니와 함께", "v": "1Pnbkbg46txql66XYwi1Flmu4tfvPrfIU", "i": "OgiCGRJWvgP8HRqo6RsmcCMp1-bGEuE_HskFwBI9eURorbB_2Opy6xp9DoXWjCDRkDj9aRMLisAMjkj8yHRIsBA8nMG7eVyYbf_W1dD-_GcGGfRaDTuYbY_TqJuOG5eaaqQ-XCEqS06iVOcImLq2Yv" },

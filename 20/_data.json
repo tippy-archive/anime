@@ -1,5 +1,5 @@
 {
-"gochiusa-03": [
+"gochiusa_03": [
 { "t": "주문은 토끼입니까? BLOOM 제1깃", "s": "방긋 카페의 마법사", "l": "제1깃<br>방긋 카페의 마법사", "v": "1s7F9QQ_lp-YTAEpdQDNIgl9i8oleIcMe", "i": "Ostb2gEXVbRE4BWwuUHNhKt-Ho2xopHwcptNEJ4lAh6MRmnTAX2l3uwVBGsx76Zh7giR_oyHjtsV_A0Bn7tARAB-mPMlooSBALLxQM8DqlQdUaX9gJxZKJKtMuhCra9Z9dPKLcZ3bJS0VtQdiXbuS9" },
 { "t": "주문은 토끼입니까? BLOOM 제2깃", "s": "소꿉친구 하트 강탈 사건", "l": "제2깃<br>소꿉친구 하트 강탈 사건", "v": "1ZEI_CseRizBvKhDNjX-A6KrCcorMDcWw", "i": "NfrD_DTMaxuPPEh1pk_rs7pyssDE-cOU4kieVAm7Wo24J1e_oRv2wVjpBQBGMhMhuWrUKoUFWKplnUg2SkbVt2zGaRwjw3VfeGcJ9tiV5eMyAYOkqAeLAgxO8V6l2J0NVw0qeWDcgxG_wNaPrV4TW6" },
 { "t": "주문은 토끼입니까? BLOOM 제3깃", "s": "세상의 모든 것은 나의 경험치", "l": "제3깃<br>세상의 모든 것은 나의 경험치", "v": "1M1q0nU1qZID6J0EggSHfRCkjfeAjgOxx", "i": "MbRfzW-CPwKIjpkyTZHiUBUh4hdTX1biAg1eXJasqjfaAhLDijHgEZ6jrJDPhg6lskg0XYoE6npGI-RdQgNrYN6E8c3zoJzDeYV9M-bDjddjreGApqLjlp4qL9wY5PBIwm9cK-Ci1g5L7E95hRcXyS" },
@@ -46,7 +46,7 @@
 { "t": "사랑하는 소행성 오프닝 테마", "s": "「걸어가자!」", "l": "오프닝 테마<br>「걸어가자!」", "v": "1gw3f5r5Pi1dvKwti2ddA1GgAIbH4egp4", "i": "P290yRIuzI7ul78rB_9JWYYWntpEVyTK2sDa-woTM23qI_HISssWJmcqhhuk_EXV_4GgDaBmklgP2Zkwsqoi0J84taD_UnhgX8WJZui-ewn94y8tQ4rwf9z35Hr7U_njoQE0dje3c7j_ayaKCW9r24" },
 { "t": "사랑하는 소행성 엔딩 테마", "s": "「밤하늘」", "l": "엔딩 테마<br>「밤하늘」", "v": "1r7prx3M72t_2fIYM-KWh1MlRX_oA7JDS", "i": "MlCHQAcMVd_lWiUPats5iCZOjJ0FZINfetZOcobUYymnOMu9fJRcRjI1xy5w2nu9nXZTZ_lm8yuhVX1uMyAQiblEQ6mJpsZAL4oNpjwtSZP8zvyLdeR8V8K86kaEppOA4n-w2z_UmHKWqRlzKawujK" }
 ],
-"kuma-bear-01": [
+"kuma-bear_01": [
 { "t": "곰 곰 곰 베어 제1화", "s": "곰 씨, 등장", "l": "제1화<br>곰 씨, 등장", "v": "1qXVTCrtXkDB5V2hqmYTwLQwnzofixLhD", "i": "PGf2VBGsF3aFCCRRMeWoA4wvah7O3RtgIE_ZxdJvj3RcJn5oMYogYJwgQt5mqW9g7aWB7rF0nTpliP16xnrg5zDCM9cDoZ_4yyc8p7LRJqtwsZFN2lbZGfaVsQEV_Q_jJOGWNp19ooW9jgxHezl2Fu" },
 { "t": "곰 곰 곰 베어 제2화", "s": "곰 씨, 소녀와 만나다", "l": "제2화<br>곰 씨, 소녀와 만나다", "v": "1lAl50me0wofISPhUJoJsVv7WNbtyrUgf", "i": "PyQpI3iG0h97V1ih0CnNH86FFlJnANbyZWwirsPHqUnY1BkcPfyaIjf18dfXu-MDuPRdDx8y9F02PFPysNphZWSqFAKOMi9mcj6efGeeFANP3sAno_Tr3DuFXopByyFvQ8vm2YZYiObQUylW1ERxOL" },
 { "t": "곰 곰 곰 베어 제3화", "s": "곰 씨, 마구 날뛰다", "l": "제3화<br>곰 씨, 마구 날뛰다", "v": "1GE1QItOXzZnG946wStHeEJL1nhGO-rOI", "i": "PcpZIRr4WaGSv_Zlq-14RjGPw3B-2QmPjkiuo-WTBeOkbOoSd5r7hjpz3mABQI4nEnmydipcN_lq6oEgdDxzoPGbszd2w5GNipSF0QWjn5ONz1ur1MhOrUnKMxWRr4zHTHm25EHRgQliI86oulqUsH" },
@@ -62,7 +62,7 @@
 { "t": "곰 곰 곰 베어 오프닝 테마", "s": "「언젠가의 기억」", "l": "오프닝 테마<br>「언젠가의 기억」", "v": "15_pq3TOsgOm5pxvJAVVBHM1rMicjTaiX", "i": "PsE7W5JbgtmhTXD-tIj0tby5ZUftYauv47KJdDxtDBmhLbbDiy8C0yU73r5LTzNbdGF1oAMvlfFCtCxRVbt97Mj2INWGu5Pmsw6qwIWSl67nXm8NiynYM_LQxuaFdZLVr_yDkarG_Qo4X2MHzMeja3" },
 { "t": "곰 곰 곰 베어 엔딩 테마", "s": "「있잖아.」", "l": "엔딩 테마<br>「있잖아.」", "v": "1jz6fjY5jM1QS28aMmo2NdL3k_FcPj-FA", "i": "O0VzHxAfXC5aP8_9vgNa9nnkHmbky0BWI84u4q0RXua6BP7-AfyW-HULkJ0WavuQQbraNV7wyt6Omz2EnuqU93DoK0a7S9_OlIENsR9prRe7tHSrP6CbIvEeDBH-P8rptJQESkNFphBsgdzo-QDSbZ" }
 ],
-"priconne-01": [
+"priconne_01": [
 { "t": "프린세스 커넥트! Re:Dive Menu1", "s": "모험의 시작 ~저녁노을 진 하늘에 버섯소테~", "l": "Menu1<br>모험의 시작<br>~저녁노을 진 하늘에 버섯소테~", "v": "1TsOGx1P3MxfBF3f9KiJIhqSMe8C1vSy1", "i": "PSix4S_X6k4-56QvdKrGGhxdAiASVznyYbMIEhO6ttSVBi83hX1BP-z_jRPLsTn5J_SYuoIbIYhy5zBTbEsGToFOr-00GZIGuSuN77NwzxxIU3hFAC3QqeROQY8b5ND9AgFmTHECP1cJC6cQ-xN__9" },
 { "t": "프린세스 커넥트! Re:Dive Menu2", "s": "변덕쟁이 고양이의 못된 장난 ~황금빛의 따끈따끈한 주먹밥~", "l": "Menu2<br>변덕쟁이 고양이의 못된 장난<br>~황금빛의 따끈따끈한 주먹밥~", "v": "1mDPhenQHrT7p8FJ3-86VvAzxIs07H4iB", "i": "NcISvUWrB7Tdum0kbKSH38dEw2DrJhTauOGfsIwIGOcl-yh3Mp5ZFZFCYpQ6EfS-Uq3bU94fvoUGTW-apzZolN3gIEQv2xGWuJVsNwTIql7kgtAsqH2roFRepu0ROOu1lJ-NbIltO8mvtHSL9gvi0J" },
 { "t": "프린세스 커넥트! Re:Dive Menu3", "s": "미식의 프런티어 ~숨겨진 맛으로 천상의 열매를 곁들여~", "l": "Menu3<br>미식의 프런티어<br>~숨겨진 맛으로 천상의 열매를 곁들여~", "v": "1Ieeso2Q7F5Py5VZks1_P5jO_U2LqVeas", "i": "PrKHdHMjKkHpK4sVY3C1jSazk2o2cIeOV9ReiUUl0NeMzxm-QBzoSB82kLuTrwob2AoBSkwETmc5pxdzNcxwB5M2vL1-z1t4PnsizfrVzVCSuQNKpd_ZPetLCRklyzQRbFjyeEGci-vqoa4wZlwkF4" },

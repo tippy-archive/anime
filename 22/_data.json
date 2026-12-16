@@ -1,5 +1,5 @@
 {
-"aharen-01": [
+"aharen_01": [
 { "t": "아하렌 양은 알 수가 없어 제1화", "s": "너무 가깝지 않아?", "l": "제1화<br>너무 가깝지 않아?", "v": "11LJc3-EVV0LyH20F9mc4e6-A49pJ61JJ", "i": "PYSWFQEv2IuDWPiK4_Q_W_5WTIgdgB4GOy_UNE1Ke6zx32LSeGiAtjED80fwdrQk2ameKk5QGh-rPViPRsDP7DzE4gx7eBpfYn3JvzT2m73ldmGMNAE0H80HL4nX-RjIk8AHflfjBpkbxd9gkpregb" },
 { "t": "아하렌 양은 알 수가 없어 제2화", "s": "미행당하고 있지 않아?", "l": "제2화<br>미행당하고 있지 않아?", "v": "1pEcFD534ttr3l0--UZUW0xRiq8qUdJ5W", "i": "MajWD8-WPvnZDpxE_lcPN2iDjkXDRLwcORk8Hxqzw2t3TArviTjyMscrBMLBVlk8-JY0wnnQWV3Au4Q2MtdQkoN_jSIjdWEJ0O0KpVz4AXhWm8nPKNQuRtMSa8Z2gO5emCD8BAC3q7eZUyDfVv4Xzs" },
 { "t": "아하렌 양은 알 수가 없어 제3화", "s": "자리 바꾸기 아냐?", "l": "제3화<br>자리 바꾸기 아냐?", "v": "1TK3fUv9K6TSP-1pGs8DFpowaI2KTqXyT", "i": "N_K38np7mibMBhCSVOYypj4S3_C4alj5E4RWbPvLc0yK1w1bukEf_14w5zvEVrWNIrsNpKTFFwnuprxqqc0HlsEM7z47pWsXEiZFuLW-yRfgcg-Ysg4X7X0qWlAzaHfx0teslJpsg0rwD9kJ4Bz2Wu" },
@@ -59,7 +59,7 @@
 { "t": "리코리스 리코일 오프닝 테마", "s": "「ALIVE」", "l": "오프닝 테마<br>「ALIVE」", "v": "1li5jX9o-OvgKGTTxEES5bCmPJSAVol6R", "i": "ODbWsUXxo3Y3j1FYXJ6CaQdt7r0nT2s1e-5FbdyXXrMTzaCtSLx_xPmeWNoGznDyA6TNfFfNZqKWemh5uNTOHGiry4ku61niFa_OicMpECL7NiGcG2ccjjjI2LLtMXFPdCrSkJiB-3yEeBZL-b91PT" },
 { "t": "리코리스 리코일 엔딩 테마", "s": "「꽃의 탑」", "l": "엔딩 테마<br>「꽃의 탑」", "v": "1rS1LD2S_vYyZQAx_cuaq39c8DaR_LZoi", "i": "NGdX9_gTVMjUU9ZJKHlhX9zbPa7Ot9D9-qxuRjpK8hZl0iJOB2H7nRoQiGQsZCYeSMcbdtyv-di8M0wU-VSzqIdwhRjCQgEZ4LZ384A-m_A-CSlLOBtzJRWM9aIXGsn_zxAsHJzCtxr7EzCXdwsgKj" }
 ],
-"priconne-02": [
+"priconne_02": [
 { "t": "프린세스 커넥트! Re:Dive Season 2 Menu1", "s": "미식을 찾아서 ~호기심은 최고의 부케가르니~", "l": "Menu1<br>미식을 찾아서<br>~호기심은 최고의 부케가르니~", "v": "172vnAKqqaA4d5JwkBJ7ZgYilTRQD-jKj", "i": "PhYuGxKsf8rOyAKzVVck-91Hv-kTKd1YUjARoK7wz1wVtctcDasO8Z23LMs4lLyrJJJ0E6Tklgxx8MljSlQun1PmHrnOutdTt7YggUiRnJR1gnsIOqrzU5TXOcS3by6AV1SS5fz27zEV2WyqbqS4QR" },
 { "t": "프린세스 커넥트! Re:Dive Season 2 Menu2", "s": "변덕쟁이 고양이의 망설임 ~달빛의 안티파스토~", "l": "Menu2<br>변덕쟁이 고양이의 망설임<br>~달빛의 안티파스토~", "v": "11Y6rRIg3jjrMcM3244kurEKIoK0CHN_G", "i": "NTCQ8gdXGT8c_-INHRBBO2ZRuCCZu9-IcpRCdR9-7HDGg3ARNXs3p2_RoJyeTqk-8KNuedgreaGIZ5QQnshty4Mel0M7JPtTnhe_EtkPtk0mzm_A8lwHMRlokLRjEmw2glIF3xdkflW4bJLpQzQuW8" },
 { "t": "프린세스 커넥트! Re:Dive Season 2 Menu3", "s": "신기한 숲의 티파티 ~애프터눈은 위험한 향기~", "l": "Menu3<br>신기한 숲의 티파티<br>~애프터눈은 위험한 향기~", "v": "1tWPJI5e60qO8WVhsqQY3MXfo7xEM42-R", "i": "NJx0szwpicVUtRcc5DNIxGRnvdDsLORHxhzIZvHfadRARbHSVw3_b8GOFyCkBDV4nbEdOvwqIrGokF9gt307IwcRzevCoUI2V5qSuSEuqV3elAWMupst-9Hx-686A-TGCpbS075nE6RKjmG_z4Vjld" },
@@ -91,7 +91,7 @@
 { "t": "슬로우 루프 오프닝 테마", "s": "「이정표→」", "l": "오프닝 테마<br>「이정표→」", "v": "1cPmuPxSNApilQdLDiQWdAgfYPzkrpks3", "i": "MeWinW8zqrF6eXGTqxp-3HdpCuNmBiD9X2U_3RmYg1vuKlM9vMB9mSdIfg_8nqOxQIfdRp2oP_-g52npUuESrj7GyBeRT7RLaE-jtPY-pIMFBd3NIy46SkTD6KHFHwA6YfaJ8SCFpl8KByiCEtuT6H" },
 { "t": "슬로우 루프 엔딩 테마", "s": "「슈와 슈와」", "l": "엔딩 테마<br>「슈와 슈와」", "v": "14UEqsUBGb1ulUo4bU-PjoPDZSENLpMTa", "i": "OF1DJOQErZF4Vo-BdJlmreUaq-3p-lALX7BmoaJjVA_QMF54-0P5SYzHP9d-l4g-cEuefiRxDHs2TFosZmVM_dM2wcneOawi4ryb3oIB_wZ76jSSyh0y9IfUeyBy0_xwuCs8w7cFHauLMu_yqeITL5" }
 ],
-"bocchi_rocks": [
+"bocchi-rocks": [
 { "t": "봇치 더 록! 제1화", "s": "데굴데굴 외톨이", "l": "제1화<br>데굴데굴 외톨이", "v": "1OU-KPlmJjQWYwX4QCs9ZyuxprKHYH5Xc", "i": "PgZuXJun5ANDc3BGuccN5Pj1kaLGq6wGxM1NYTvbtlKS9RrLJuXgP6Q8kXL2oRKN53mzZlEsXyveHhZIgRsu3eh6x99O9AndD5O0iw6AMj8JmSb9MC9NHaBdljtOurcR3qXPks_pCF2y8gALWmjvm7" },
 { "t": "봇치 더 록! 제2화", "s": "내일 봐", "l": "제2화<br>내일 봐", "v": "1oB4nhJ3H0DvNQZFsLX82uQf3f7C6STao", "i": "NkNhZuOY5pz21ZJVeTq5wB5hgYy_mpdjI2kn85vTXIU0S_M--VFykCfDM-YbE7EyfoqmfTeNTvGCCA9BKKwO_ZPO-8u9ugXj4RoZB1cZZs0qiGW38Gr1DhRrDyUzK4_7PbzTpavtPeTrdBAqJAzDG1" },
 { "t": "봇치 더 록! 제3화", "s": "돌아온 기타", "l": "제3화<br>돌아온 기타", "v": "1t6lxYFhYv6WEwqtQRA07lJf15Chvt5tv", "i": "OqJctH8B-ajN7znsIC3XYAnFIP52pttIkDkSFec7WIzhluC52_iIkCLG8KKxcqIbAAQGqsvPViMWqGeSRn0pLXmBSWAgOqE-Lb41R53q9bygKBlKrLN4xh_T7Tvmk_gT7YSOeYY7XrjHkT_BPXh8L0" },

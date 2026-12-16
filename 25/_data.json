@@ -66,7 +66,7 @@
 { "t": "길드의 접수원인데, 야근이 싫어서 보스를 혼자 토벌하려고 합니다 오프닝 테마", "s": "「퍼펙트 데이」", "l": "오프닝 테마<br>「퍼펙트 데이」", "v": "10b__Wpk9RVcQfJ3b4mWnC0UyKpdbiUXB", "i": "MCj_71GwdSkVQScmUgZVhpPBvo68qyT95fFifmBHtNYa0pj9nAuqeWPDe9-IOeYSVsgNVlSxGp68pi0LTKEQZEWLuWZ42MTrcFEzUdbmCmbY01o1ZHazMCIw4ZVjFH_TG3IbXCYpWKVzXQcX-uI7rX" },
 { "t": "길드의 접수원인데, 야근이 싫어서 보스를 혼자 토벌하려고 합니다 엔딩 테마", "s": "「내일의 나에게 행복 있으라」", "l": "엔딩 테마<br>「내일의 나에게 행복 있으라」", "v": "1voEvYqXyT3IZIZ3hyyTcwPGYYMjGbJsk", "i": "PJHIrgS59zVW5b93mofyygBzFyiJm73--s-5VF3R-G14OasgM0MMYOouTT3rwjmhQqPP-lCeYXTjMFo73b0574VXsmZWqx6VKGRONmMjScYP4fdeE9OpaLLktdTSDGTtvB3P79iqqGwmv5mFwF9N2V" }
 ],
-"aharen-02": [
+"aharen_02": [
 { "t": "아하렌 양은 알 수가 없어 Season2 제1화", "s": "전학생 아냐?", "l": "제1화<br>전학생 아냐?", "v": "1IBKc4A6GfxpbCbxpnHJk5Doz_BAmFkwY", "i": "N8euIB6uUVl77FrJyJnPckDhbv9Vcjkf0bNsvlXV_X9L2CDQomQzTXdMWrbp47hm_6_ol6_a6P2_L_JxWmXmMA9l-QF1S2SD1I-rx_dn6plou4cS4S-aZCJzj09jL1LAvzAY057Ow0VJ7G_MIHUfIM" },
 { "t": "아하렌 양은 알 수가 없어 Season2 제2화", "s": "물동물동 아냐?", "l": "제2화<br>물동물동 아냐?", "v": "1GVMKBeHMsDIJ_Uzms4LDSuqG4P1e6fVe", "i": "OOHXHIidopwEcSQJGlXO63Sqtr15wH5ppyldxYto9_zwgsr5uWOrckqxpLMps7TveVCd_JIgPQ4LJxp36adhJv_85knbQzM-Q7vS2Bls11ZBnrv7oY-IFmogw93GRGW0aze3-hQ-v3UKFTwCthKZnZ" },
 { "t": "아하렌 양은 알 수가 없어 Season2 제3화", "s": "체육 대회 아냐?", "l": "제3화<br>체육 대회 아냐?", "v": "1Mu7p7JXTH8SooYO4IgjTlehvD8CjVAAL", "i": "PhMxY1jfwM2z3rviR0oWE8mNNcxveCwzjtS_gzdOkhJkG5uoTnV5U5jx6ODm0_mOKK0ZW_Lf3lo_ROFj6gi-f4cNQ_s4SudkikExLup7N-bvbFDOWAVOGT8_NuFFmKZKmyhrTgKktWA9O3x3LKg5Aj" },
@@ -82,7 +82,7 @@
 { "t": "아하렌 양은 알 수가 없어 Season2 오프닝 테마", "s": "「미열마」", "l": "오프닝 테마<br>「미열마」", "v": "1ghZrc_lHOC_cgCeGLjusV8wSxNmq9JWi", "i": "ObQwn8RB9efr61ToS95H7W5nW98aNmrNtp8LiBLDRdkTgf7_3NcXqeP4279xA4ILjsOpGdvz1x3_xAP1kA0Nii4Cs8ey4rZOCdnLfx1Yi-xAl6rR7gY2b3hDmIl7wmaByfIkXvtipdtbHQnK7jXFu8" },
 { "t": "아하렌 양은 알 수가 없어 Season2 엔딩 테마", "s": "「트와일라잇」", "l": "엔딩 테마<br>「트와일라잇」", "v": "1LkV6nvGOA20J0ulr3r2kMEKyyJEF4SM_", "i": "MK5MMAl3YFNc8OgPsPtTamGmzBp4yTuu9C9KYWm_e32DVRQCIzl6v4DVqBcmMIRK9qyKXd_bI63buyZGDSMDmJTj-UQ9Rfm0pQ27c9oDZfNBAbQBJ3hSCK03uDKhdI_0rydCQo37yiHNuY0l-hE1So" }
 ],
-"takopi_project": [
+"takopi-project": [
 { "t": "타코피의 원죄 제1화", "s": "2016년의 너에게", "l": "제1화<br>2016년의 너에게", "v": "1BaJvCk-YJggCsXWgRZIMK8OHDrkGOwzM", "i": "PB1tDrfVAaNgcxScofWLweBx9_0T4wUdXQY6PE35guM_me9YQrqLSmNnfypX5iGInb3ToW6Z5RKOGYb4dkWKDugiKU-pmwItmOxduy2ET8mmzJXVllLTbGk4a4blHkpyKy9WNsTa30-oYijdRJn_Na" },
 { "t": "타코피의 원죄 제2화", "s": "타코피의 구제", "l": "제2화<br>타코피의 구제", "v": "1XHAG3tg-ysCuCNNtx5iiGOeVBsp2g51p", "i": "O5BK1kZwqU_sO-y5iq_kukwmib9BotspBVoR9TKC11qtpUhKev04cdpdFLTEBbgQSSljrx2IPTpqyprevkxEDCOO4M06-lK5fOUalpwizOZgHS0caftdWAZlJ88139sKmLV8uJytUF64sW0sZ7eUYT" },
 { "t": "타코피의 원죄 제3화", "s": "타코피의 고해", "l": "제3화<br>타코피의 고해", "v": "1VwfAXNC81A1NE2xMoXP5R3hwjHyE5gEM", "i": "PMHT4uoloeKZR8ZtjVUZ_LbPzQp2U35uaD6ovxDLk14qMLAXXMbV6eU4EE2hAaogz10yauuxGVm5xP4oesqJw9BIgimozbdb2UYDCWuHQwKf7D4-GUDuGf1p9cMCus8Zrkt9LzURFWuqx-iWx-b_iJ" },
@@ -92,7 +92,7 @@
 { "t": "타코피의 원죄 오프닝 테마", "s": "「Happy Lucky Chappy」", "l": "오프닝 테마<br>「Happy Lucky Chappy」", "v": "1l_GOQuyFYK-VLRHEoKvfYrUlncr1Gp4K", "i": "MjHdCRkio5pstzKCJ3WJszoFYnBIK2c8mmmiNbsAOBwR0y42wg9lHCFQFnz6XNfXZ1VeVsHoGkZ4Zk107vTTajTyt5cdi19bLj9Whw-mSCIXPPz_eoFS5DB_ahnvhFYjHDRoOZBFN4QVs3IWRObAWq" },
 { "t": "타코피의 원죄 엔딩 테마", "s": "「유리의 선」", "l": "엔딩 테마<br>「유리의 선」", "v": "1W0-uBdQZv8AlCSxZmcnRW86iR8SIAHpi", "i": "PWMVoeEz41Cx9akdRkHKY_cfUzae3Ik4hjgr-fCs9N08722wPrZxSCcIsakV1KcxA7_3RrXznIIpQnEOJG3UlxyWrAX5GSebfLrgLg903JF2c0SLb6eBMwnDG1Gdto0w6fzmWihpR5EXCqi1ASkkq0" }
 ],
-"gacen_girl": [
+"gacen-girl": [
 { "t": "게임 센터 소녀와 이문화 교류 제1화", "s": "소년, 오락실 소녀를 만나다", "l": "제1화<br>소년, 오락실 소녀를 만나다", "v": "1J4iBUlb2jQ52KUi0mGXWfPgyjvRMUwDx", "i": "OsDrjDPLtghF-qYDCmMLyPtFY15wWo_IPy4RSL-IZQ3iT74X4pHudg_eRdTLnORLOBOu9aKRjdYhG9DsIuhL0ZAnb4B9XlyKJMhMBVdAOJ76kyq96VmfxCAZAHB5G_VsAiSNCwPRabVOwN7gzlaM14" },
 { "t": "게임 센터 소녀와 이문화 교류 제2화", "s": "밀어도 안 되면, 당겨라", "l": "제2화<br>밀어도 안 되면, 당겨라", "v": "1idDBjKkG89ifX-swmRMeJ97AivOKTufE", "i": "OqAbbCKHa5jLcauk-MMH90egajZt4Kuu5u7v0no2jgmsB7WnQUu814Zk7Ho9zkXDGiXIgyFu8IiD6xryzfaw6umE5xBI-waNaQVksdALiQ2ES6EFWJpCzTpttpBzxqIGOGbv4Jp9WNnE396vfYjW1T" },
 { "t": "게임 센터 소녀와 이문화 교류 제3화", "s": "오빠는 어디에 있어?", "l": "제3화<br>오빠는 어디에 있어?", "v": "1AvfUTYvirRlRkpwtdSlsvYq4f0bARdlZ", "i": "Ne-k3UvtNERgniNuD4I8Y93Bob2offywhJp-iFZ0nnFIinS9tyGi8bvsdU6xLxxbiO9dCb-g6KullXeRrFL1kU7ZZaYa7fz172lErfE9aZvbAG-E67djbr3NPd87Ebng2z_RvQ9B0hMzwMx1bLO3Qn" },

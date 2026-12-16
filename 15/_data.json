@@ -1,5 +1,5 @@
 {
-"aria-04": [
+"aria_04": [
 { "t": "ARIA The AVVENIRE capitolo 1", "s": "그 만나고 싶었던 당신에게...", "l": "capitolo 1<br>그 만나고 싶었던 당신에게...", "v": "1DxI2sHQvV_mpvqWK29XZferisGX3MeuL", "i": "O8C2W6Q68yxen0dMVZ_u6Gv1CIesFfR59CuWm4354cGoYC6alQWHR1atrLQN1afQ7-nM7wwMcawUbzmqRPio9uyoSq1Pv6-hvSJBdYd5b4P5bfGbM9x9uM1FQhewGmAgJnUJ4T7wwIlL4D-jGyKHTV" },
 { "t": "ARIA The AVVENIRE capitolo 2", "s": "그 따뜻한 이별은…", "l": "capitolo 2<br>그 따뜻한 이별은…", "v": "1DszYJ5JXwtBJku8zCS2afv7gmOC02_MS", "i": "M1-qN4qErld4NHiTJq_ou3ZHZM2YK8xkfNFlFSAPrOBJ-k6UtMK9c6yEYJp_VauMz02L_VsO3gDa1r1TUlUuSJlXrqOtm5q6WT7rqjqu2qawRJEJn4x8izg8B84jFMHAkdPaA8iNDvnRf9CrpiwMY5" },
 { "t": "ARIA The AVVENIRE capitolo 3 [End]", "s": "그 아득한 미래에…", "l": "capitolo 3 [End]<br>그 아득한 미래에…", "v": "1IS3SNGiV8O6GmmkLi2zNadbBo3pOHzkn", "i": "PoQMdzJapXjVNSC6JoM5m3E7X_38AWaBGm95f1I-Mra7SxZS9Q4k80WxHYfnlPd08TokmODZNojbl5HMGVQ5aP4OkMO--BC3iLoM_M94PyRPAJVF8fJ6VXWnA7famvbL0wmeVBCo26U4m_Kjp6gBKz" },
@@ -23,7 +23,7 @@
 { "t": "학교생활! 엔딩 테마", "s": "「We took each other's hand」", "l": "엔딩 테마<br>「We took each other's hand」", "v": "1NCTFRJgebiJ6RVg1y-Vcac_IWVgxE1ZW", "i": "Ne5j7KjGZo_wI77hbt5vbOrBZ4r8sSoXhxpe-APoHhDU9eArpou-48gyp3NPuDlYv_kqaofc6VdO_xrc0sgXCQ2LMFmEKbmWqUW-WVed2HoCPp5u5gKNSX_sp1070fHGi0bCSUWhLmfduI1S8rO7IY" },
 { "t": "학교생활! 엔딩 테마", "s": "「애프터글로우」", "l": "엔딩 테마<br>「애프터글로우」", "v": "1OrMfoZaxhVucBxKEkcBFC85MkwkcQ0Mt", "i": "NG87oXhgCvazM8pm1Rem2jnnBwevmCd0cdq4Avr87z0RJ_eoMUcIXQsIm-z152KW556Y_eDEwvxuavzorKvhORr47h5_whLN6fzEem7Twy6gF_SXmvVCgUZCoM5Pt9cKgo0kFYsWDw1Z9adU_WNV7H" }
 ],
-"gochiusa-02": [
+"gochiusa_02": [
 { "t": "주문은 토끼입니까?? 제1깃", "s": "미소와 플래시가 성가신 이것은 제 '자칭 언니'입니다", "l": "제1깃<br>미소와 플래시가 성가신<br>이것은 제 '자칭 언니'입니다", "v": "1gWdoZPJ004r5ZbdJNoA9h0LKOEoyZfku", "i": "MaBlbdaiOrruHubNIf_rHJsFwB_Rjoagl0LHnyb6uf9GQFE8pTAgMXSqp71bR_Ccq8luTI7aKNto-rfvC_2teKzFtAXSfckERc3yM3k14ZPp4mIcIUTPTS0A76kWZGAwCIg-aTHt6g0XO21idIIpWt" },
 { "t": "주문은 토끼입니까?? 제2깃", "s": "잿빛 토끼와 재투성이가 된 공주", "l": "제2깃<br>잿빛 토끼와 재투성이가 된 공주", "v": "1H_bus5GfFsvKvTMjI1TCd4vu3X3krePL", "i": "OYochI9996eV3vE7rkQzKF4-VRztusEebpdvDRiTDgyhgLuCL1K3DjQk2MD8FyHCkPyLwgd4RJGCC8Sb4pPsaY89UsjEG6MmN_6r_C-Iceq5fh1sq0I8RZBKRzyjA5_9SUePTwz2IWoSzu_w9HHdyV" },
 { "t": "주문은 토끼입니까?? 제3깃", "s": "회전 무용 전설의 오리부대", "l": "제3깃<br>회전 무용 전설의 오리부대", "v": "1Ub5p4CVP5DW5FCS-pDBLOsHDIglNFugR", "i": "MH_k6dw8yhmJBkVHU0WSs9D0lxriaF3DqVZ4wi1cQt1Djln6xF9eH-OlkEjuvZuLusAPWeQT1-R_xkp7CQrpo3u4Tj6AKsZe2rk0t3LvQLsfoete7Oo9rwac3xQEM5aKT9bneHZsXNnqTstGV8wrF9" },
@@ -41,7 +41,7 @@
 { "t": "주문은 토끼입니까?? 엔딩 테마", "s": "「왠지모를 미래」", "l": "엔딩 테마<br>「왠지모를 미래」", "v": "1SAZvUfb35e-PsMdAVS2WDmBNbR_39t6H", "i": "PeaIF7gBy5SAn6ctBs9Jkp-N8gVnhyTWs_E7YaEMvAMd-ZaLShVpDgA3ri7FfYMMbdA0ELY4uaV2M-wJNdrmA0HVzFLPdaNLHB7WyLMhu33zSKmj7X-_woaMTo7q_AveBKtUNncY4fLFbgV2EGjQ9R" },
 { "t": "ご注文はうさぎですか？？", "s": "CHINO Birthday Party", "l": "ご注文はうさぎですか？？<br>CHINO Birthday Party", "v": "19LVvkEbYjOKjEMeSTN-NIphamEKf2BzI", "i": "MuN4DVfH5WSKSL-WuCAGyoWSu8Cw7FDriedfg6wBCvuAEZAELYY8lbZ3EPXNcPbFGlN07oqgr3__3ncAoCvHWT9J1ceBkYv5bJpY6KXCE9PkcL8RurdlOwoFpRReQ565GqNFzBSu_tHgu21Un4Rdge" }
 ],
-"kinmosa-02": [
+"kinmosa_02": [
 { "t": "헬로!! 금빛 모자이크 Episode 1", "s": "봄이 왔다", "l": "Episode 1<br>봄이 왔다", "v": "1bUd5exyQdlW98zPZgwX8mLgGwOOMc42z", "i": "M7cdDIFfjBc7DAgYx9hyIwxO-lCVbEu7bsY0y3uZsdRmyoPjNsbIlVFzKumVEvXnupH3-fXGU0_QrXT7OEMVxWyaP8WrhdiuWTe32v0yUFN5pAnGwjwoe9_RdB-NTv1AejVQEpJgyCgaJHIXYiycB-" },
 { "t": "헬로!! 금빛 모자이크 Episode 2", "s": "프레젠트 포 유", "l": "Episode 2<br>프레젠트 포 유", "v": "1l_hyEkNjx0TPRVEwbEUfjhftKHxphf-T", "i": "MG9_e7QBhUFDOes0AAP9NQhdFIcz6AkAm13yG01fnn-o767IwGHSgnk66oYiOB9KkzTUWAWcOuUgWvN9Hm5PHKyN56CVDhVM05fuva1ZjALw6DgahFp107FE385V6AWwvSUEO0cHevYPjfpZx-cic6" },
 { "t": "헬로!! 금빛 모자이크 Episode 3", "s": "당신이 너무 눈부셔서", "l": "Episode 3<br>당신이 너무 눈부셔서", "v": "1pVph2bBEjsKAdT7gmZ19QHDP913gZL9Q", "i": "OkZuDproiJQbLfT5OSGpfpfKENqJzT1gWSEzxjFyVm9esveN9-Ga2XVdR-t25OVeim9eVQuCKZZJNkQhlqOd6IUJqL0FYeMrIBUFdlCpOtO9Ijk6srl3hKqJxSvtN7Qb3SDTH1SGEOeEYlutfCCQL0" },
@@ -57,7 +57,7 @@
 { "t": "헬로!! 금빛 모자이크 오프닝 테마", "s": "「꿈빛 퍼레이드」", "l": "오프닝 테마<br>「꿈빛 퍼레이드」", "v": "1HTrewsYNLC9HQc2EOI4GKiF7DeEBWaAc", "i": "Nuve3YSF_7Gnph1Kvwk4dLg5BTJr2QlCTmemjk3gCyatR38X5UEzHEJU1-I9iR6ER0CLSSMVSC4ZjATOlu7aqNXMW1A-IOu8mUg9QuKjwy67gxEsXhPu8TgKNDJp0aijc0NhGryXEkjw49AGDDGacX" },
 { "t": "헬로!! 금빛 모자이크 엔딩 테마", "s": "「My Best Friends」", "l": "엔딩 테마<br>「My Best Friends」", "v": "1kuEMaFB3zkmPGUQLyuF23UKsLUmd8WSB", "i": "MLS2iwK_fC_ZbTIKLAruXSX9LtL8byVsYgz3W4isLSrT5YeaFTBeb6MZiMABQU21O2z_jZIMfrF2F5GIg-ZaKdQnVLxs3IKxSCPz8M4_UKYrsfr-V9BTmtk9iegU6M700E7tJOXkjq9NsLbp7Pu1tV" }
 ],
-"nonnon-02": [
+"nonnon_02": [
 { "t": "논논비요리 리피트 제1화", "s": "1학년이 되었다", "l": "제1화<br>1학년이 되었다", "v": "1eyOC-dYekmBNGPn9aDeJhSpbjDPBFkrl", "i": "PZoLMjUB_aHF_PWnVOtmkoipgywQkvgnldGmMGAMeddTN0-9v3C429FnL5SxKRYBXH9RGgpEbO1PDDN3keH-V4L3nJ0yOdRGtEgSMepM1BFo6oMXmdt3VH9v3MimUbIfyUkKIN0A4xhTjjYGYtIrCD" },
 { "t": "논논비요리 리피트 제2화", "s": "별을 보러 갔다", "l": "제2화<br>별을 보러 갔다", "v": "1H2HKkl2vSWHf0CoaVXpEcUg6fY7Bm_98", "i": "Mr5neqm3n96oYvRNQSTaXJ9mPbyrFM-x4dNq9RxkICmPwVCgjRDiiiD4FliwuZPrI1PqT5RaRAmTFFsYJp6cgyTEQQfusXgLtArRg5MySXMy8YE5KDWEwxhVSQJyyUimf0gCk83m7JyqgjSHqLGpSc" },
 { "t": "논논비요리 리피트 제3화", "s": "연휴 중에 의욕을 냈다", "l": "제3화<br>연휴 중에 의욕을 냈다", "v": "1IkUNtr8gNgD9r4Zu6V59Lv2UQG8Zlm5G", "i": "OuSDn5Ogl1efB3wXNlTOuEjf3zm59rMV7jyDlJ9_6ipu391-q-UEbAJTI5TMh_e5wqXFM-58X2SodblpqkE_y5c1HW5zmDrZzxhwekJ_Y4HPNq_juIDZFcaRJD3Yxsu4P3TLEd1Mn22C8M_2vlGOTq" },
@@ -75,7 +75,7 @@
 { "t": "논논비요리 리피트 엔딩 테마", "s": "「어서 와」", "l": "엔딩 테마<br>「어서 와」", "v": "1BdKxIvgwkfJRFsMQvQjDwSq96o7i5ynj", "i": "NUeEHTwjg10RwcvLtqu89gqgsk1MUwdygOO2IJZvrLMJiE1dAEYFgGgOBg7vv61aJXlU2j7LoZrhVq26xVcwgGJNIFbiTJoAIcUdEQpbW8cJ2ufG7Yo10KK7J9DPgzAtThWuEAswBE4KnsDMbfXuEn" },
 { "t": "논논비요리 리피트 엔딩 테마", "s": "「어서 와」", "l": "엔딩 테마<br>「어서 와」", "v": "1wuvijANNKZBOcMHtKwl3BVMJb6tZhNwl", "i": "M-oV4OGubJAYd6n66jDDiPm7svpQUONC7UBjg3IMxnnTEGdQ3d0f82TCuTl3wE1mcawye91_-Xrp59gxEwR1D4fb_oIeCFmKX4rLuSQPB-ab9ZVJYxzN9uoycwypcytkfSQy06VVskUQo3fgq27_lS" }
 ],
-"tamayura-movie": [
+"tamayura_movie": [
 { "t": "타마유라 ~졸업사진~ 제1부", "s": "芽-きざし-", "l": "제1부<br>芽-きざし-", "v": "1uL4ruVqEyPfgwTnVAMrjIa2ouM14PUVm", "i": "MAMiK66vKDTohLOPC9CQX5xLPlycU9qtXvaYyRqwF8sd2kaHgDCqgW4iVx7hFfnAaO5Tk-BqSAsWnbYjWI0rGwd-xfmcf2VK3fMmNyjGQ3OERsT27301Axyy2dYZJPy2F5OUi7_Ea6jqiEFbHRcdMk" },
 { "t": "타마유라 ~졸업사진~ 제2부", "s": "響-ひびき-", "l": "제2부<br>響-ひびき-", "v": "1HfURDhk46enQdLTaJlcOd2UWjU7ivOrd", "i": "PkjQ3TNEAY5DhDQu5MI2P911KNN5r7j2KEfpEt1p-h5yx_9NALHT9fNV9JEcZp9rwNCJOMAv7Sqr8wp8FAHJ4g_mlCPuFaRdeUo1xfieyP7sQgqMHY0DfpUBoS-e-CEQfaKFwgv632PEyYMJDllZCQ" },
 { "t": "타마유라 ~졸업사진~ 제3부", "s": "憧-あこがれ-", "l": "제3부<br>憧-あこがれ-", "v": "1M-3vw-KiJAA6pFgnlelGpNP5aM_H1y44", "i": "M8rp7CxXYVIv6SfGLggY4jLeH6e9BPJPxK8Ok8Xa08cv5lr85Khs2tFfczCKkRFkmfxQWjgYrsMHpXblPI1ZcVnCYfOgprVVGaUKSwnBCyrpQgxkwnZ8nisgnp8jJHHK8wqqF_aqX5SpoV1JWvLfL8" },
