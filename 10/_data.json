@@ -1,4 +1,24 @@
 {
+"": [
+
+],
+"ladies-vs-butlers": [
+{ "t": "레이디×버틀러! ROUND 1", "s": "보이×레이디", "l": "ROUND 1<br>보이×레이디", "v": "1gKXzVFZQ5Jr0H05ZDfm_d5bEPSgzRmIh", "i": "P941UCzbkvNZj-34K3atxUkgMsNI2zogb3noeUxafwyhc7bfOMOYM1NxNPckNqaGr9GQ1oHziFQI719XuLdkXnTqw4W-kB8tnln1b5gl_WecAwwhk2yU-U_ipvnacopim3g1_hnRw4F92Ae1E3m15_" },
+{ "t": "레이디×버틀러! ROUND 2", "s": "레이디×레이디!", "l": "ROUND 2<br>레이디×레이디!", "v": "1N4jGHQEDnJSrUAhVl3c2Gp22OEW7nTP9", "i": "O_Mtjo4KDfYMgySzLDbRnPxBUSs0h5Z4wsX5RpNGndALpYACFtKOR9PI9v4y4x1kn9yoAC0CaX6crGYe-2xhaV8xEwLTrQxVucomMNdBS2qdhzESAL537tOtnL43f09KjuBJ9f7Tav6zt8-kJz34Cm" },
+{ "t": "레이디×버틀러! ROUND 3", "s": "카드×레이디?", "l": "ROUND 3<br>카드×레이디?", "v": "1GkwbFc-6aFe2mexZJq39c-YvIS8FFIMh", "i": "P8Yy9kuHndC_PDXeOVRX29pG_FelFgWQPnri3nsIWnRog4ApnYWs39S8pIca8u1P_YhXHBbc_J1UQoSP8W_qVVSa2_4OusVzGBHsyeIwMLUNAgwN3nYzCR_kCXN5EU-DvRp1BuAzeJFOmTdr1DbnsA" },
+{ "t": "레이디×버틀러! ROUND 4", "s": "레이디×Virgin?", "l": "ROUND 4<br>레이디×Virgin?", "v": "1F1kOY-XZtWzQJ12se1FNSvqg4GtuXGGZ", "i": "Pc1n5MAFkgsMXS527Lj_UG3vhbj51ZywC8i4OViDGpv_9ngWrCkYZSBLB0Pa2yYPv-oPgd6LIaXX_p0Ml2to2ODHBqBEMSOUshsdjtD3MdMz9pW3ZLxt_UqYohKOhip_tzQdzpjUfdefSs2fcCO4gA" },
+{ "t": "레이디×버틀러! ROUND 5", "s": "레이디×레이디!!", "l": "ROUND 5<br>레이디×레이디!!", "v": "1N-8qFldRZOqy38dqE3nnkbnkiFveU8gr", "i": "NkCfSvziC0jNkac1XOH3-q9DJ4aSNfohEqb7PwTiBbq0z445uCLDDqRUyKwIZ3tIItYgdKqERLbs5dhTzWvNDSKIA0NiIm7q6ivoO_UVt_VOEkY93mB5cGRRreVDlhhCWIfrJVIU67aqSiYdpWUqEf" },
+{ "t": "레이디×버틀러! ROUND 6", "s": "시크릿×보이?", "l": "ROUND 6<br>시크릿×보이?", "v": "1mNIwhbAUzXyKowwQKsl1SXHgSq6bFpGs", "i": "PSk6G2fwNCgKn4BxjrQB2VG2VNni7kWxUkUvShUuSszTXaH2_EyIYYWveknpM5H7Q0mp04S_OckOxGra51fkeHjrblP1tDkKV4lQa2PhVtXNfgKAQsfEeCAxiceJqJNrY45QI_kXB_03pK3NpxqbUb" },
+{ "t": "레이디×버틀러! ROUND 7", "s": "레이디×매지컬", "l": "ROUND 7<br>레이디×매지컬", "v": "1veDQpUGDRMPiDOj3_jh0-1kD2cXBcPk_", "i": "OhFCPZKl3sKIgFRq4v9dgZKiDSo0VCTiH5y0XFwNBNwanpLg72eRLwF-HhiJwQum8vcmkWvRCjxWvJIvzKVbLM_egRjRaUMPcycniLDq69dcziIoWJ4pUdkocnX9ElUJqom5qdVPfEPmE9p4uG84vg" },
+{ "t": "레이디×버틀러! ROUND 8", "s": "님×스캔들", "l": "ROUND 8<br>님×스캔들", "v": "1EBIFoBqC-auA6CyCnohPWxrR1ltEA-Gp", "i": "N6EneE9rkKxBEduW2IIvpTle8yjLVsxOnsiWLz3eMPjm8yGZVEJorwt7FFV8eW89oriwOrMPixl_5MMynfe-jbIhKfrpzPfUEMTSlK3au8u5vhsZcXMPB2JE5ymnxaaMQIVe6a5jU_qD-fn1n9rvlX" },
+{ "t": "레이디×버틀러! ROUND 9", "s": "데이트?×체이스!", "l": "ROUND 9<br>데이트?×체이스!", "v": "1IJepgctL0rvaoYgPl3pEK9Tam4mlPIUK", "i": "NDPPxQrBYWmg8J6_aUEPs6QdVfYOD-0_SwwuNCak9uNHZkFIFegakXtTC64aks8qoWFiRiBRThxXasbn33L9Hq7q7okOF12hULhZXa6s9hI5rvJhZfQTKgAwxO9qcmvbWmucWxq1Wd5QAZQXiKQCQB" },
+{ "t": "레이디×버틀러! ROUND 10", "s": "러브레터×랩소디", "l": "ROUND 10<br>러브레터×랩소디", "v": "1JSN4FWEb-wRRezJT2qNzqvHtoP1svIbU", "i": "OTrg8qUO9OFSYpH4dsCHXVn2mkNYBDJ-x504XHJU6HfvXr-pu34L1VngNiqcSXjMHgV75QJpvkAwHFIxcB48K2Wo1oyg1LdmghDt9MWx0Uy-rAopnBpco4YS5Yrgxq5uRQ2Cpx0032C6h47iPOgv8h" },
+{ "t": "레이디×버틀러! ROUND 11", "s": "레이디×레이디!!!", "l": "ROUND 11<br>레이디×레이디!!!", "v": "1gF_FpX962JIbmiaYrpmq8-qCuizEgZA-", "i": "PlT4UzGqqK8M3X84Rb-I1pv27CXGcHgXXb6i5sA0yY7kE4NgnGmt6KtWvep5Jzi_XDZi5J9zi2MG3cqfEH9Idb-lYCkRIwBvGejiZiJL282LUZB11wElrff4-9fp_Voy2nzbsTjOowvfSOG191gILe" },
+{ "t": "레이디×버틀러! ROUND 12 [End]", "s": "레이디×버틀러!", "l": "ROUND 12 [End]<br>레이디×버틀러!", "v": "1RaKfjP87nX0h6jzIZcXUtNq3GpRZwD5D", "i": "OJ7fizbjHgVCnkLLErhOh179DzUFF6iJQxAGODd4pLPYbRFxLJoCoyfg5TqkobyG1q3saDSuBn0f1ckGDiGC72XxWPy54dL_Kd5-Zm2g2Ha-7quIkUKTdIv7SiqSyI8FBL_SsEqtXrpr99sSvHwlER" },
+{ "t": "레이디×버틀러! 오프닝 테마", "s": "「LOVE × HEAVEN」", "l": "오프닝 테마<br>「LOVE × HEAVEN」", "v": "1c4hrDK9OnNjmwGgJwRe9KKuhPckKCLJ8", "i": "NQpFt5ZWOV0Rf51KM9iLWBUWbWI8pv2h2xOy5jyk9OD11CsBBmt3miGsNJkqFPl2dMd5NbVBHILYHjQ2VSoPrAARaLJiDw2qdAEkBRXx-1szMVQFb9HApWkN3OvkTVseIxGPCpasu_-_rOueMBXJ8y" },
+{ "t": "레이디×버틀러! 엔딩 테마", "s": "「my starry boy」", "l": "엔딩 테마<br>「my starry boy」", "v": "1pf9xQrdUFSrr5HR0z60fs3IBT42sfShe", "i": "PXwwBpdsfWJF3w36foEPIaHDwYSYP4j_9gw0FaOHX5x177iBZ6hfBqkD0tzYzw48RI1uSzUqy1Lip539VnJOxL6k2V9aHOm96QI0ARNy-UTubxPvUtTSKhqhgQSzO5WFBQqvNZVcDKjJ9vG2NWZjjl" },
+{ "t": "레이디×버틀러! 엔딩 테마", "s": "「my starry boy」", "l": "엔딩 테마<br>「my starry boy」", "v": "1G8WvFeYO8ljQ3iex3JCxdXF9M-7i6yD8", "i": "OPjOFpMTGMhqhUyahrDxtY0P76YB_WFZdphu7df1sn5IS4l6jobdsllAweZ7hNpqg14UOqGrh6NHY9tUGsy-PV8-kG814lrJPJk4XnczamUquXBmnZGI6ljSNh6-H7ooccKvEkU4-EnUd8l5QpvPhS" }
+],
 "ika-musume_01": [
 { "t": "침략! 오징어 소녀 제1화", "s": "침략할 것이오징!・동포 아니오징?・강적이오징", "l": "제1화<br>침략할 것이오징!<br>동포 아니오징?<br>강적이오징", "v": "1a9PGSdZl8koJbykO204jVyDpBHnnxowK", "i": "MYDDFNe-zPUKTXpsH4jLLkh2UIPkgZNUa0v9gJ9v7YpQrxWdRm9q5zKY4ldpvoy6ZKCGLk6WQmu0aOrifL5LNeY28imDFuq3H77CIgMHINBxGM51C1ZVjOQcueGDXd2uFGuEMFbpSCimyt6Zc5F-kv" },
 { "t": "침략! 오징어 소녀 제2화", "s": "같은 편이오징・축하해주오징・遊ばなイカ?", "l": "제2화<br>같은 편이오징<br>축하해주오징<br>遊ばなイカ?", "v": "15iNtNY3QdaZeO1msVLG3YlrbtKyvtzwL", "i": "OjZRo14OEB6QCup4KBJpD30m75IBRUJeSTCQozNS8uEAapre9sIZiB0ESIVyQmvOKd01WOzDYFFzUvfkBYp3q53naCCMufNgG7hOPPRZqAcoaHAUOTCdVgqP1HbarwSKmWVWG1-0D4TEsqj1D74UyX" },
